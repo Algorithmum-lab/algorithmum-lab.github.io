@@ -20,8 +20,8 @@ const translations = {
     brands_label: "Empresas onde liderei resultados e transformação",
     traj_kicker: "Experiência Executiva",
     traj_title: "Trajetória orientada a P&L, escala e excelência operacional",
-    exp_alg_period: "Atual · Fundador",
-    exp_alg_role: "Fundador & CEO",
+    exp_alg_period: "Fundador · Inovação & IA",
+    exp_alg_role: "Fundador",
     exp_alg_desc:
       "Liderança estratégica e técnica na criação de agentes de IA, chatbots omnichannel, automações sob medida, sites de alta conversão, aplicativos, dashboards e produção de vídeos comerciais para empresas.",
     exp_cogna_dir_role: "Diretor",
@@ -129,8 +129,8 @@ const translations = {
     brands_label: "Companies where I led growth and transformation",
     traj_kicker: "Executive Track Record",
     traj_title: "A career driven by P&L, scale, and operational excellence",
-    exp_alg_period: "Current · Founder",
-    exp_alg_role: "Founder & CEO",
+    exp_alg_period: "Founder · AI & Innovation",
+    exp_alg_role: "Founder",
     exp_alg_desc:
       "Strategic and technical leadership delivering AI agents, omnichannel chatbots, custom automations, high-converting websites, apps, dashboards, and commercial video production.",
     exp_cogna_dir_role: "Executive Director",
